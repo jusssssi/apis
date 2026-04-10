@@ -1,0 +1,5 @@
+Bread,Baguette,2.5,White,250
+Bread,Rye Loaf,3.0,Rye,500
+Bread,Whole Wheat,3.5,Whole Wheat,400
+Pastry,Croissant,2.0,Butter,100
+Bread,Ciabatta,2.8,White,300
